@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>NGT</title>
+
+    <link rel="stylesheet" href="css/reset.css" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.14.0/css/all.css"
+      integrity="sha384-HzLeBuhoNPvSl5KYnjx0BT+WB0QEEqLprO+NBkkk5gbc67FTaL7XIGa2w1L0Xbgc"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="navbar__container">
+
+        <a href="index.html" id="navbar__logo">
+          <i class="fas fa-gem"></i>NGT
+        </a>
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="index.html" class="navbar__links">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a href="products.html" class="navbar__links">Products</a>
+          </li>
+          <li class="navbar__item">
+            <a href="about.html" class="navbar__links">About Us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <img
+      src="images/picture25.png"
+      class="bouncing-star"
+    />
+    <div class="register">
+      <h1>Create Account</h1>
+
+      <form id="registerForm" class="register__form">
+
+        <input type="text" id="username" placeholder="Username" required />
+
+        <input type="email" id="email" placeholder="Email" required />
+
+        <input type="password" id="password" placeholder="Password" required />
+
+        <input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm Password"
+          required
+        />
+        <button type="submit">Register</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+    <div id="cookie-consent" class="cookie-consent">
+      <p>
+        We use cookies to improve your experience. By clicking “Accept”, you agree
+        to our use of cookies.
+      </p>
+      <div class="cookie-buttons">
+        <button id="cookie-accept">Accept</button>
+        <button id="cookie-decline">Decline</button>
+      </div>
+    </div>
+    <div class="main">
+      <div class="main__container">
+        <div class="main__content">
+          <h1>NEXT GENERATION</h1>
+          <h2>TECHNOLOGY</h2>
+          <p>See what makes up different.</p>
+          <a href="index.html" class="main__btn">
+            <span >Get Started</span>
+          </a>
+        </div>
+        <div class="main__img--container">
+          <img id="main__img" src="images/pic1.svg" alt="Main image" />
+        </div>
+      </div>
+    </div>
+    <div class="services">
+      <h1>See what the hype is about</h1>
+      
+      <div class="services__container">
+        <div class="services__card">
+          <img src="images/picture1.jpg" alt="Experience Bliss" />
+          <h2>Experience Bliss</h2>
+          <p>AI Powered technology</p>
+          <a href="products.html">
+            <button >Get Started</button>
+          </a>
+        </div>
+        <div class="services__card">
+          <img src="images/picture2.webp" alt="Are you Ready?" />
+          <h2>Are you Ready?</h2>
+          <p>Take the leap</p>
+          <a href="products.html">
+            <button >Get Started</button>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer__container">
+      <div class="footer__links">
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>
+              <a href="about.html">About Us</a>
+            </h2>
+            <a href="/">How it works</a>
+            <a>Terms of Service</a>
+          </div>
+          <div class="footer__link--items">
+            <h2>Contact Us</h2>
+            <a>Contact</a>
+            <a>Support</a>
+          </div>
+        </div>
+        <div class="footer__link--wrapper">
+          <div class="footer__link--items">
+            <h2>Social Media</h2>
+            <a>Instagram</a>
+            <a>Facebook</a>
+          </div>
+        </div>
+      </div>
+          <div class="footer__logo">
+            <a id="footer__logo">
+              <i class="fas fa-gem"></i>NGT
+            </a>
+          </div>
+          <p class="website__rights">
+            © NGT 2026. All rights reserved
+          </p>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
